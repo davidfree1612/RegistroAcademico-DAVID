@@ -1,0 +1,26 @@
+{
+  "estudiantes": [
+    {
+      "_nombre": "David Narvaez",
+      "_clases": [
+        {
+          "clase": "Arquitectura de computadoras",
+          "nota": "74"
+        }
+      ]
+    },
+    {
+      "_nombre": "David Narvaez",
+      "_clases": []
+    },
+    {
+      "_nombre": "David Narvaez",
+      "_clases": []
+    }
+  ],
+  "clases": [
+    "Programacion II",
+    "Ingles II",
+    "Arquitectura de computadoras"
+  ]
+}
